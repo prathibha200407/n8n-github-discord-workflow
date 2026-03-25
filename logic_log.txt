@@ -1,0 +1,1 @@
+In this workflow, GitHub API rate limits were handled by reducing the number of API calls using a Limit node, which ensures only one result is processed at a time. This minimizes unnecessary requests. Additionally, authenticated API requests were used to improve the rate limit threshold and ensure smooth execution.
